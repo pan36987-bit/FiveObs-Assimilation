@@ -1,0 +1,1 @@
+此处可分子目录放置配套的 wrfout_d01* 或 wrfinput_d01* 和 wrfbdy_d01*。也可修改 pipeline.py 的 WRF_DATA_ROOT 使用已有目录。
